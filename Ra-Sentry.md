@@ -21,7 +21,7 @@ The Ra Sentry can be deployed across various energy facilities, including:
 
 ## Development Progress
 
-The development board for the Ra Sentry can be found [here](https://github.com/cywf/sentinel-project/projects/Ra-Sentry). It provides a detailed breakdown of the tasks, progress, and milestones related to this Sentry.
+The development board for the Ra Sentry can be found [here](https://github.com/users/cywf/projects/48). It provides a detailed breakdown of the tasks, progress, and milestones related to this Sentry.
 
 ## Collaboration
 
