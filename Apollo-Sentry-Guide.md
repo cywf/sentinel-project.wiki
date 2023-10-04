@@ -22,7 +22,7 @@ The Apollo Sentry can be deployed across various healthcare institutions and fac
 
 ## Development Progress
 
-The development board for the Apollo Sentry can be found [here](https://github.com/users/cywf/projects/53). It provides a detailed breakdown of the tasks, progress, and milestones related to this Sentry.
+The development board for the Apollo Sentry can be found [here](https://github.com/users/cywf/projects/54). It provides a detailed breakdown of the tasks, progress, and milestones related to this Sentry.
 
 ## Collaboration
 
